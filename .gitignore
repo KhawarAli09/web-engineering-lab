@@ -1,1 +1,11 @@
 node_modules/
+# Lab 07 Next.js project
+web/node_modules/
+web/.next/
+web/out/
+web/build/
+web/.vercel/
+web/coverage/
+web/.env*
+web/data/feedback.json
+web/app/data/feedback.json
