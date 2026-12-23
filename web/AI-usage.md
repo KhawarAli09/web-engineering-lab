@@ -82,3 +82,10 @@ A database with transaction support and unique constraints would be more suitabl
 ### 6. Student Responsibility
 
 AI-generated suggestions were reviewed and tested during implementation. The student remains responsible for understanding the code, verifying its behavior, and explaining the implementation during the lab evaluation.
+
+## Lab 09 – Database and Drizzle ORM
+
+- Used ChatGPT to understand Drizzle ORM, database constraints, migrations, transactions, and indexes.
+- Used AI assistance to review and debug TypeScript code for PGlite and Drizzle queries.
+- Used AI assistance to understand and resolve the N+1 query problem.
+- Tested the scripts and application locally to verify the results.

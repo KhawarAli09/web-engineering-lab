@@ -29,6 +29,17 @@ export default function RootLayout({
               <li><Link href="/" className="nav-link">Home</Link></li>
               <li><Link href="/office-hours" className="nav-link">Office Hours</Link></li>
               <li><Link href="/feedback" className="nav-link">Feedback</Link></li>
+              <li>
+  <Link href="/register" className="nav-link">
+    Register
+  </Link>
+</li>
+
+<li>
+  <Link href="/account" className="nav-link">
+    My account
+  </Link>
+</li>
             </ul>
           </nav>
         </header>
